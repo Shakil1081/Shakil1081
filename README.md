@@ -24,7 +24,7 @@
 
 | Project | What it does | AI | Stack | Role |
 |---|---|---|---|---|
-| **TourSoft** | Tour booking platform | AI chatbot for tour recommendations | Laravel, React, Vue.js | Senior Developer |
+| **TourSoft** | Building an AI-driven SaaS platform for tour businesses | AI chatbot for tour recommendations | Laravel, React, Vue.js | Senior Developer |
 | **AI Demo Post Generator** | WordPress plugin that creates realistic demo blog posts with tags, images and scheduling | OpenAI or local LLMs (Ollama, LM Studio) | PHP, WordPress | Developer |
 | **Bulk Import Distribution System** | Tracks imported goods from vessel to feed mills; replaced a large Excel workbook | Built end-to-end with Claude Code (AI coding agent) | Laravel 12, Tailwind CSS | Directed and reviewed |
 
