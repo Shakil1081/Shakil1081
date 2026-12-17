@@ -40,7 +40,7 @@
 | **Inventory Management System** | — | Inventory management for efficient product tracking | Database design, system integration and user interface development |
 | **Join Bangladesh Army** | Bangladesh Army | Projects related to Bangladesh Army operations | Team member: managed project deliverables and timelines |
 | **Course Kit Design and Development** | Bangladesh University of Professionals | Comprehensive course kit for students | Led the design and development of materials |
-| **School Management System** | — | Administrative and academic management | Team member: backend development, integration and testing |
+| **School Management System** | Rangpur Cantonment Public School and College | Administrative and academic management | Team member: backend development, integration and testing |
 | **Account Management** | SQ Group | Accounts for client projects and financial operations | Maintained accurate financial records and smooth account management |
 
 ---
