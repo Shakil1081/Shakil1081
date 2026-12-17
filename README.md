@@ -34,7 +34,7 @@
 
 | Project | Organization | What | Role |
 |---|---|---|---|
-| **VAT Management Software** | NVR | VAT management system: multi-tenant SaaS architecture and subscription billing (Python, Django) | Technical Lead |
+| **VAT Management Software** | NVR | VAT management system ([vatxpert.io](http://vatxpert.io/)): multi-tenant SaaS architecture and subscription billing (Python, Django) | Technical Lead |
 | **Audit Plus** | [BRAC Bangladesh](https://www.brac.net) | Audit management system: audits, templates, questions, reports and notifications (Laravel 11, Livewire, Docker) | Full-stack Developer |
 | **Naturo E-commerce** | Naturo BD | E-commerce website ([naturobd.com](https://naturobd.com/)), built with Laravel | Full-stack Developer |
 | **Height Clearance Automation** | [Civil Aviation Authority of Bangladesh (CAAB)](https://caabhc.gov.bd/) | Automated system for height clearance management | Team member: implemented system functionality and optimized the process |
