@@ -34,8 +34,8 @@
 
 | Project | Organization | What | Role |
 |---|---|---|---|
-| **VAT Management Software** | — | VAT management system: multi-tenant SaaS architecture and subscription billing (Python, Django) | Technical Lead |
-| **Height Clearance Automation** | — | Automated system for height clearance management | Team member: implemented system functionality and optimized the process |
+| **VAT Management Software** | NVR | VAT management system: multi-tenant SaaS architecture and subscription billing (Python, Django) | Technical Lead |
+| **Height Clearance Automation** | CAAB | Automated system for height clearance management | Team member: implemented system functionality and optimized the process |
 | **E-Learning System** | প্রাথমিক শিক্ষা অধিদপ্তর | E-learning system for educational purposes | Team member: system architecture, development and deployment |
 | **Inventory Management System** | — | Inventory management for efficient product tracking | Database design, system integration and user interface development |
 | **Join Bangladesh Army** | — | Projects related to Bangladesh Army operations | Team member: managed project deliverables and timelines |
