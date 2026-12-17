@@ -37,7 +37,7 @@
 | **VAT Management Software** | NVR | VAT management system: multi-tenant SaaS architecture and subscription billing (Python, Django) | Technical Lead |
 | **Audit Plus** | [BRAC Bangladesh](https://www.brac.net) | Audit management system: audits, templates, questions, reports and notifications (Laravel 11, Livewire, Docker) | Full-stack Developer |
 | **Naturo E-commerce** | Naturo BD | E-commerce website ([naturobd.com](https://naturobd.com/)), built with Laravel | Full-stack Developer |
-| **Height Clearance Automation** | Civil Aviation Authority of Bangladesh (CAAB) | Automated system for height clearance management | Team member: implemented system functionality and optimized the process |
+| **Height Clearance Automation** | [Civil Aviation Authority of Bangladesh (CAAB)](https://caabhc.gov.bd/) | Automated system for height clearance management | Team member: implemented system functionality and optimized the process |
 | **E-Learning System** | প্রাথমিক শিক্ষা অধিদপ্তর | E-learning system for educational purposes | Team member: system architecture, development and deployment |
 | **Inventory Management System** | Bangladesh Army | Inventory management for efficient product tracking | Database design, system integration and user interface development |
 | **Join Bangladesh Army** | Bangladesh Army | Projects related to Bangladesh Army operations | Team member: managed project deliverables and timelines |
