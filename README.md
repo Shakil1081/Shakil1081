@@ -13,7 +13,7 @@
 
 ## About me
 
-- **Senior Developer at TourSoft** (tour booking company), building an **AI chatbot for tour recommendations**
+- Currently **Senior Developer at TourSoft**
 - **8+ years** building scalable web applications with **PHP**, **WordPress**, **Laravel**, **JavaScript**, **MySQL** and **ReactJS**
 - Integrating **LLMs** into products and building complete business applications with **AI coding agents**
 - I specialize in dynamic, responsive, high-performance websites, enjoy tackling challenging problems and keep improving my technical skills
