@@ -39,6 +39,7 @@ I specialize in creating dynamic, responsive, and high-performance websites, and
 ##  Projects & Experience
 ### **VAT Management Software**
 - **Description**: Developed a VAT management system.
+- **Features**: Multi-tenant SaaS architecture and subscription billing.
 - **Stack**: Python, Django.
 
 ### **Height Clearance Automation**
