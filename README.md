@@ -40,7 +40,7 @@
 | **Height Clearance Automation** | [Civil Aviation Authority of Bangladesh (CAAB)](https://caabhc.gov.bd/) | Automated system for height clearance management | Team member: implemented system functionality and optimized the process |
 | **E-Learning System** | প্রাথমিক শিক্ষা অধিদপ্তর | E-learning system for educational purposes | Team member: system architecture, development and deployment |
 | **Inventory Management System** | Bangladesh Army | Inventory management for efficient product tracking | Database design, system integration and user interface development |
-| **Join Bangladesh Army** | Bangladesh Army | Projects related to Bangladesh Army operations | Team member: managed project deliverables and timelines |
+| **Join Bangladesh Army** | [Bangladesh Army](https://join.army.mil.bd/) | Projects related to Bangladesh Army operations | Team member: managed project deliverables and timelines |
 | **Course Kit Design and Development** | Bangladesh University of Professionals | Comprehensive course kit for students | Led the design and development of materials |
 | **School Management System** | Rangpur Cantonment Public School and College | Administrative and academic management | Team member: backend development, integration and testing |
 | **Account Management** | SQ Group | Accounts for client projects and financial operations | Maintained accurate financial records and smooth account management |
